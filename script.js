@@ -391,20 +391,20 @@ let currentOpenedBox = null; // Variable to track currently opened box
 
 const gifts = [
     {
-        image: 'https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=300',
-        text: 'Kue ulang tahun spesial untukmu! 🎂'
+        image: 'foto_hadiah/mie_ayam.jpg',
+        text: 'Di traktir mie ayam sama rival ramadhan calon suami sepuasnya! 🍜'
     },
     {
-        image: 'https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?w=300', 
-        text: 'Hadiah istimewa di hari spesialmu! 🎁'
+        image: 'foto_hadiah/voucher.webp', 
+        text: 'Voucher belanja nihhh dari akuu calon suamiii! 🛍️'
     },
     {
-        image: 'https://images.unsplash.com/photo-1527529482837-4698179dc6ce?w=300',
-        text: 'Balon warna-warni untuk perayaanmu! 🎈'
+        image: 'foto_hadiah/kebab.jpg',
+        text: 'Nihhh makannn biar kenyangggg! 🥙'
     },
     {
-        image: 'https://images.unsplash.com/photo-1621303837174-89787a7d4729?w=300',
-        text: 'Cupcake manis untuk hari manismu! 🧁'
+        image: 'foto_hadiah/jokowi.jpg',
+        text: 'Semangat lah wahai anak muda Siti Halida salam pakde<br>- Presiden Jokowi 🇮🇩'
     }
 ];
 
