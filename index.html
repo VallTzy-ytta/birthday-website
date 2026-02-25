@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <title>Happy Birthday! | Siti Halida</title>
+    
+    <!-- SEO & Meta -->
+    <meta name="description" content="Website ulang tahun interaktif spesial untuk merayakan momen bahagia.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Shrikhand&display=swap" rel="stylesheet">
+    
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="loading">
+
+    <!-- Loading / Welcome Screen -->
+    <div id="welcome-screen">
+        <div class="welcome-content">
+            <h1 class="bounce">Are You Ready Honeyy?</h1>
+            <p>Coba klikk yang di bawah donggg!!!</p>
+            <button id="enter-btn" class="retro-btn">Let's Party! <i class="fas fa-music"></i></button>
+        </div>
+    </div>
+
+    <!-- Music Player (Hidden but togglable) -->
+    <div class="music-control">
+        <button id="music-toggle" class="glass-btn">
+            <i class="fas fa-play"></i>
+        </button>
+        <audio id="bg-music" loop>
+            <!-- Lagu Selamat Ulang Tahun - DISKORIA -->
+            <source src="foto_mywife/DISKORIA bersama LALEILMANINO, ANDIEN & BANDUNG JAZZ ORCHESTRA — SELAMAT ULANG TAHUN Lyric Video.mp3" type="audio/mp3">
+        </audio>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="glass-nav">
+        <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#journey">Journey</a></li>
+            <li><a href="#games">Games</a></li>
+            <li><a href="#wishes">Wishes</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="hero">
+        <div class="hero-content" data-aos="fade-up">
+            <span class="badgem icon-badge">✨ It's Your Day! ✨</span>
+            <h1 class="retro-title">HAPPY <br> <span class="highlight">BIRTHDAY</span></h1>
+            
+            <!-- Countdown -->
+            <div id="countdown" class="glass-panel">
+                <div class="time-box">
+                    <span id="days">00</span>
+                    <small>Days</small>
+                </div>
+                <div class="time-box">
+                    <span id="hours">00</span>
+                    <small>Hours</small>
+                </div>
+                <div class="time-box">
+                    <span id="minutes">00</span>
+                    <small>Mins</small>
+                </div>
+                <div class="time-box">
+                    <span id="seconds">00</span>
+                    <small>Secs</small>
+                </div>
+            </div>
+        </div>
+        
+        <div class="hero-bg-elements">
+            <!-- Animated shapes via CSS/JS -->
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+        </div>
+    </header>
+
+    <!-- Memory Wall / Fun Facts -->
+    <section id="fun-facts" class="marquee-section">
+        <div class="marquee-content">
+            <span>🎉 FUN FACT: Paling suka makan pedas 🔥</span>
+            <span>⭐ KAMPUS FAVORIT: UNPAD 🦁</span>
+            <span>🎵 SONGS: Retro Pop Vibes 📻</span>
+            <span>💖 HOBBY: Jalan-jalan & Tukang Turu ✈️</span>
+            <span>🎉 FUN FACT: Paling suka makan pedas 🔥</span>
+            <span>⭐ CALON PRESIDEN PIIHAN NYA: PAK ANIS 🦁</span>
+            <span>🎵 SONGS: Retro Pop Vibes 📻</span>
+            <span>💖 calon ssuaminya: Rival Ramadhan ❤️</span>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="container">
+        <h2 class="section-title">Captured <span class="highlight-text">Moments</span> 📸</h2>
+        <div class="gallery-grid">
+            <!-- Birthday Themed Images -->
+            <div class="gallery-item tilt-card">
+                <img src="https://images.unsplash.com/photo-1558636508-e0db3814bd1d?w=500" alt="Birthday Cake" loading="eager">
+                <div class="caption">Sweet Celebration</div>
+            </div>
+            <div class="gallery-item tilt-card">
+                <img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=500" alt="Birthday Balloons" loading="eager">
+                <div class="caption">Colorful Balloons</div>
+            </div>
+            <div class="gallery-item tilt-card">
+                <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=800" alt="Birthday Party" loading="eager">
+                <div class="caption">Party Time</div>
+            </div>
+            <div class="gallery-item tilt-card">
+                <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=500" alt="Birthday Cupcakes" loading="eager">
+                <div class="caption">Delicious Treats</div>
+            </div>
+            <div class="gallery-item tilt-card">
+                <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=500" alt="Birthday Candles" loading="eager">
+                <div class="caption">Make a Wish</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline / Journey Section -->
+    <section id="journey" class="container">
+        <h2 class="section-title">The <span class="highlight-text">Journey</span> 🚀</h2>
+        <div class="timeline">
+            <div class="timeline-item left reveal">
+                <div class="content glass-panel">
+                    <h3>UTBK</h3>
+                    <p>Cerita awal yang kelak akan menjadi sesuatu yang besar "eh ini tuh bener D10?"".</p>
+                </div>
+            </div>
+            <div class="timeline-item right reveal">
+                <div class="content glass-panel">
+                    <h3>GRUP WHATSAPP</h3>
+                    <p>Awal percakapan yang bertanya "apakah pada lolos?"</p>
+                </div>
+            </div>
+            <div class="timeline-item left reveal">
+                <div class="content glass-panel">
+                    <h3>CHAT WHATSAPP</h3>
+                    <p>Seemua berawaal dari menanyakan nama dan tempat posisi duduk</p>
+                </div>
+            </div>
+            <div class="timeline-item right reveal">
+                <div class="content glass-panel">
+                    <h3>Sekarang</h3>
+                    <p>orang nya baik, gemesin, imoettt, pinter, cantik, agak ngeselin tapi gapapa gemessss soalnya🥰❤️</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Love Letter Envelope - Integrated -->
+        <div class="love-envelope-integrated" id="love-envelope">
+            <div class="envelope">
+                <div class="envelope-flap"></div>
+                <div class="envelope-body">
+                    <div class="heart-seal">💌</div>
+                </div>
+            </div>
+            <p class="envelope-text">Ada pesan spesial untukmu...</p>
+        </div>
+    </section>
+
+    <!-- Interactive Games Section -->
+    <section id="games" class="container">
+        <h2 class="section-title">Birthday <span class="highlight-text">Games</span> 🎮</h2>
+        <div class="games-grid">
+            <div class="game-card glass-panel">
+                <h3>🎂 Tiup Lilin Virtual ahahahah</h3>
+                <div class="candle-game">
+                    <div class="cake">🎂</div>
+                    <div class="candles">
+                        <div class="candle lit" data-candle="1">🕯️</div>
+                        <div class="candle lit" data-candle="2">🕯️</div>
+                        <div class="candle lit" data-candle="3">🕯️</div>
+                        <div class="candle lit" data-candle="4">🕯️</div>
+                        <div class="candle lit" data-candle="5">🕯️</div>
+                    </div>
+                    <button id="blow-candles" class="retro-btn small">Tiup Lilin nya sayanggggg! 💨</button>
+                    <p class="game-instruction">Klik buat niup semua lilin nya!</p>
+                </div>
+            </div>
+            
+            <div class="game-card glass-panel">
+                <h3>🎁 Buka Hadiah Surprise</h3>
+                <div class="gift-game">
+                    <div class="gift-boxes">
+                        <div class="gift-box" data-gift="1">🎁</div>
+                        <div class="gift-box" data-gift="2">🎁</div>
+                        <div class="gift-box" data-gift="3">🎁</div>
+                        <div class="gift-box" data-gift="4">🎁</div>
+                    </div>
+                    <p class="game-instruction">Klik kotak hadiah untuk membuka surprise!</p>
+                    <div id="gift-result" class="gift-result">
+                        <div class="gift-timer-bar" id="gift-timer-bar"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wishes Section -->
+    <section id="wishes" class="container">
+        <h2 class="section-title">Make a <span class="highlight-text">Wish</span> 🌠</h2>
+        <div class="wishes-grid">
+            <div class="wish-card glass-panel sticky-note-1">
+                <p>"Happy Birthday! Semoga panjang umur dan sehat selalu. salam dari presiden kesayangan kamu"</p>
+                <h4>- Pakde Jokowi</h4>
+            </div>
+            <div class="wish-card glass-panel sticky-note-2">
+                <p>"Nanti di kirim MBG 10 truckkk spresialll untuk nak halida🥰"</p>
+                <h4>- Prabowo</h4>
+            </div>
+            <div class="wish-card glass-panel sticky-note-3">
+                <p>"19Jt lapangan kerja akan di realisasikan besok malam, mohon bersabar"</p>
+                <h4>- Gibran</h4>
+            </div>
+            
+            <!-- Add Form for interaction -->
+            <div class="wish-form glass-panel">
+                <h3>Kirim Ucapan</h3>
+                <form id="greeting-form">
+                    <input type="text" placeholder="Nama Kamu" required>
+                    <textarea placeholder="Tulis ucapan..." required></textarea>
+                    <button type="submit" class="retro-btn small">Kirim 💌</button>
+                </form>
+                <div id="new-wishes" class="new-wishes-container"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Birthday Quiz Section -->
+    <section id="quiz" class="container">
+        <h2 class="section-title">Birthday <span class="highlight-text">Quiz</span> 🧠</h2>
+        <div class="quiz-container glass-panel">
+            <div id="quiz-question" class="quiz-question">
+                <h3>Tes Pengetahuan Umum!</h3>
+                <p>Apa kepanjangan dari ASEAN?</p>
+                <div class="quiz-options">
+                    <button class="quiz-option">🌏 Association of Southeast Asian Nations</button>
+                    <button class="quiz-option">🌍 Asian Southeast Economic Alliance</button>
+                    <button class="quiz-option">🌎 Alliance of South East Asian Nations</button>
+                    <button class="quiz-option">🗺️ Association of South East Asian Network</button>
+                </div>
+            </div>
+            <div id="quiz-result" class="quiz-result hidden">
+                <h3>Hasil Quiz:</h3>
+                <p id="quiz-score">Skor: 0/10</p>
+                <button id="restart-quiz" class="retro-btn small">Main Lagi</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Made with ❤️ for You from your husband Rival Ramadhan. © 2025</p>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+        <div id="lightbox-caption"></div>
+    </div>
+
+    <!-- Floating Hearts Animation -->
+    <div class="floating-hearts">
+        <div class="heart">💖</div>
+        <div class="heart">💝</div>
+        <div class="heart">💕</div>
+        <div class="heart">💗</div>
+        <div class="heart">💓</div>
+    </div>
+
+    <!-- Love Letter Modal -->
+    <div id="love-letter-modal" class="love-letter-modal">
+        <div class="love-letter-content">
+            <button class="close-love-letter" id="close-love-letter">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="letter-header">
+                <h2>💕 Untuk Calon Istriku Tersayang 💕</h2>
+                <div class="letter-date">27 Februari 2026</div>
+            </div>
+            <div class="letter-body">
+                <p>Di hari yang istimewa ini, aku ingin kamu tahu betapa bersyukurnya aku bisa mengenal dan mencintaimu. Kehadiran kamu membuat hariku menjadi lebih berwarna dan cerah dan yang pasti hatiku juga menjadi lebih hangat dengan adanya cinta dari kamu🥰🥰❤️</p>
+                
+                <p>Walaupun kita tahu proses yang kita lalui cukup panjang dan rumit tapi aku percaya bahwa dengan tekad yang kuat dan komitmen aku yakin kita bisa melewati ini semua.</p>
+                
+                <p>Semoga ALLAH menjaga kamu, mempermudah rezeki kamu, dilancarkan semua urusannya, dijauhkan dari hal-hal buruk, dibukakan pintu rizkinya, dan membuat hati kamu lebih tenang dan juga menguatkan diri kamu di setiap langkahnya dalam mengejar impian yang kamu kejar dengan mencakup semua aspeknya.</p>
+                
+                <p>Makasih udah jadi diri kamu yang kuat, lembut, penyayang, gemesin, imutttt bangettt, pinter jugaa dan penuh cinta, walaupun terkadang nyebelin ahahahah tapi gapapa yang penting itu kamu dan itu gemesin🥰🥰😘</p>
+                
+                <p>Aku selalu berdoa, semoga dalam ulang tahun ini menjadi salah satu langkah kecil kita menuju hari-hari yang lebih besar yang akan kita jalani bersama hingga nanti kita dipersatukan dalam ikatan yang halal🥰🥰❤️</p>
+                
+                <div class="letter-signature">
+                    <p>Dengan cinta yang tulus,</p>
+                    <p><strong>Rival Ramadhan</strong></p>
+                    <p>Calon Suami Tersayang 💖</p>
+                </div>
+            </div>
+            <div class="letter-footer">
+                <button class="close-letter-btn retro-btn" id="close-letter-btn">
+                    Tutup Surat 💕
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Birthday Surprise Modal -->
+    <div id="surprise-modal" class="surprise-modal">
+        <div class="surprise-content">
+            <span class="close-surprise">&times;</span>
+            <h2>🎉 SURPRISE! 🎉</h2>
+            <p>Kamu sudah mengeksplorasi semua fitur website ini!</p>
+            <div class="surprise-gift">
+                <div class="gift-animation">🎁</div>
+                <p>Selamat ulang tahun! Semoga hari-harimu selalu penuh kebahagiaan! ✨</p>
+            </div>
+            <button id="claim-surprise" class="retro-btn">Terima Surprise! 🎊</button>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>""
